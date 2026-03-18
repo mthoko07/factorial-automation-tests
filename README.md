@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Factorial Calculator — Automation Test Suite
 
 Playwright automation tests for the Factorial Calculator application at:
@@ -147,3 +148,7 @@ npx playwright show-report
 
 QA Engineer Assessment
 March 2026
+=======
+# factorial-automation-tests
+Playwright automation tests for the Factorial Calculator QA assessment
+>>>>>>> afae62f12872b6e7c4757b5e18c9bcf00caef65f
